@@ -1,0 +1,16 @@
+# Default: normalise line endings for text
+* text=auto eol=lf
+
+# Workbench project files are UTF-8 XML with a BOM. Treat them as binary so Git
+# never rewrites line endings inside them — a mangled .wbpj will not open.
+*.wbpj  -text -diff
+
+# Solver output is machine-generated. Keep it byte-exact so the quoted excerpts
+# in the LOG.md files stay verifiable against the artifact.
+*.out   -text
+*.prt   -text
+*.trn   -text
+*.log   -text
+
+# Shell scripts must keep LF to run
+*.sh    text eol=lf

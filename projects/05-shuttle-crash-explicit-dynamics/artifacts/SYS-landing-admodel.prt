@@ -1,0 +1,798 @@
+ ANSYS
+      License feature : explicit_basic
+      License type    : Academic Student
+
+
+
+       AAAAAA   UU    UU  TTTTTTTT   OOOOOO   DDDDDDD   YY    YY  NN    NN  TM
+      AA    AA  UU    UU     TT     OO    OO  DD    DD   YY  YY   NNN   NN
+      AA    AA  UU    UU     TT     OO    OO  DD    DD    YYYY    NNNN  NN
+      AAAAAAAA  UU    UU     TT     OO    OO  DD    DD     YY     NN NN NN
+      AA    AA  UU    UU     TT     OO    OO  DD    DD     YY     NN  NNNN
+      AA    AA  UU    UU     TT     OO    OO  DD    DD     YY     NN   NNN
+      AA    AA   UUUUUU      TT      OOOOOO   DDDDDDD      YY     NN    NN
+
+
+
+
+           Copyright 2026, ANSYS, Inc.  All rights reserved.
+           Unauthorized use, distribution or duplication is prohibited.
+
+
+
+
+ 
+
+
+
+
+                                2026 R1
+                                   
+                 Point Releases and Patches installed:
+                                   
+                  Ansys, Inc. License Manager 2026 R1
+                   Discovery (full install) 2026 R1
+                         Core WB Files 2026 R1
+                       optiSLang Core UI 2026 R1
+                    CFX (includes CFD-Post) 2026 R1
+                            Chemkin 2026 R1
+                            EnSight 2026 R1
+                          FENSAP-ICE 2026 R1
+                  Fluent (includes CFD-Post) 2026 R1
+                 Polyflow (includes CFD-Post) 2026 R1
+                   Forte (includes EnSight) 2026 R1
+                             Rocky 2026 R1
+                           TurboGrid 2026 R1
+                    ACIS Geometry Interface 2026 R1
+                  AutoCAD Geometry Interface 2026 R1
+              Catia, Version 4 Geometry Interface 2026 R1
+              Catia, Version 5 Geometry Interface 2026 R1
+              Catia, Version 6 Geometry Interface 2026 R1
+       Creo Elements/Direct Modeling Geometry Interface 2026 R1
+              Creo Parametric Geometry Interface 2026 R1
+                  Inventor Geometry Interface 2026 R1
+                   JTOpen Geometry Interface 2026 R1
+                     NX Geometry Interface 2026 R1
+                 Parasolid Geometry Interface  2026 R1
+                 Solid Edge Geometry Interface 2026 R1
+                 SOLIDWORKS Geometry Interface 2026 R1
+                             Speos 2026 R1
+                          SpaceClaim 2026 R1
+                           Speos RPC 2026 R1
+                       Zemax OpticStudio 2026 R1
+                       Dynamic Reporting 2026 R1
+                             Aqwa 2026 R1
+                            Autodyn 2026 R1
+                   Material Calibration App 2026 R1
+                      Mechanical Products 2026 R1
+                            Motion 2026 R1
+                       Academic Student 2026 R1
+
+
+
+
+                            Solver :   EXPLICIT
+                             Build :   AUTODYN-3D Academic V-2026 R1           
+                Model File Version :   2026 R1
+                        Build Date :   20260113
+                 Current Date/Time :   20260805 12:46 (+0530GMT)
+                          Platform :   64 bit
+                              Beta :   FALSE
+                   User Subroutine :   FALSE
+               MPI Library Version :   Intel(R) MPI Library 2021.14 for Windows* OS
+
+
+
+
+
+                             IDENT :   admodel                                                                                                                                                                                                                                                         
+                             Title :                                           
+                       Description :                                                                                                                                                                                                                                                                   
+                       Start Cycle :            0
+                        Start Time :  0.00000E+00
+                         Precision :   Double
+
+
+
+
+   UNITS
+
+                            Length :   millimeter
+                              Mass :   milligram 
+                              Time :   millisec. 
+
+
+
+
+   SYMMETRY PLANES
+
+             Symmetry plane at X=0 :   No        
+                               Y=0 :   No        
+                               Z=0 :   No        
+
+
+
+
+   WRAPUP PARAMETERS
+
+                       Cycle Limit :     10000000
+                        Time Limit :  1.00000E+00
+     Maximum Energy Error Fraction :  1.00000E-01
+            Energy Reference Cycle :            0
+
+
+
+
+   MULTIPLE LOADSTEP DEFINITION
+
+     Step    Type             Step End Time   Static Damping   Convergence Tol.  Max. Iterations
+
+        1    Standard         1.0000E+00      0.0000E+00
+
+
+
+
+   LOADSTEP OUTPUT CONTROLS
+
+     Step    Results       Value      Restarts       Value      Trackers      Value
+
+        1    Global          -         Global          -         Global          -     
+
+
+
+
+   TIME STEP INFORMATION
+
+                 Minimum Time Step :  5.64179E-06
+                 Maximum Time Step :  1.00000E+08
+                 Initial Time Step :  5.64179E-05
+           Time Step Safety Factor :  9.00000E-01
+                      Mass scaling :  OFF
+
+
+
+
+   GRAVITATIONAL CONSTANTS
+
+             Global X Gravity :  0.00000E+00
+             Global Y Gravity :  0.00000E+00
+             Global Z Gravity :  0.00000E+00
+
+
+
+
+   GRAVITATIONAL AND ACCELERATION CONSTANTS - SUM AT START CYCLE
+
+             Total  X Acceleration :  0.00000E+00
+             Total  Y Acceleration :  0.00000E+00
+             Total  Z Acceleration :  0.00000E+00
+
+
+
+
+
+ 
+   DAMPING CONSTANTS
+
+                 Hourglass Damping :  1.00000E-01
+                    Static Damping : Per loadstep
+
+
+
+
+   ARTIFICIAL VISCOSITY
+
+               Quadratic Viscosity :  1.00000E+00
+                  Linear Viscosity :  2.00000E-01
+     Apply Lin.vis. in exp. for HE :  No
+     Art. vis. in structured shells:  Yes
+
+
+
+
+   GLOBAL OUTPUT CONTROLS
+
+                    Save Results On  : Time
+                    Increments :        5.00000E-02
+                    Save Restarts On  : Time
+                    Increments :        2.00000E-01
+                    Save Trackers On : Cycles
+                    Increments :        1.00000E+00
+
+
+
+
+   CUTOFF VALUES
+
+                   Velocity Cutoff :  1.00000E-06
+                 Soundspeed Cutoff :  1.00000E-06
+                     Radius Cutoff :  1.00000E-03
+                  Maximum Velocity :  1.00000E+10
+               Maximum Temperature :  1.01000E+20
+                    Join Tolerance :  5.00000E-02
+
+
+
+
+   METHOD OF CALCULATING CHARACTERISTIC ZONE DIMENSION
+
+                     Method to Use :  Diagonals
+
+
+
+
+   METHOD OF UPDATING LAG/ALE CELL DENSITIES AND COMPRESSIONS
+
+                     Method to Use :  Automatic
+
+
+
+
+   USER VARIABLES
+
+     Fortran name  User name     Restart  Rezone
+
+     VAR01         VAR.1         N        N
+     VAR02         VAR.2         N        N
+     VAR03         VAR.3         N        N
+     VAR04         VAR.4         N        N
+     VAR05         VAR.5         N        N
+     VAR06         VAR.6         N        N
+     VAR07         VAR.7         N        N
+     VAR08         VAR.8         N        N
+     VAR09         VAR.9         N        N
+     VAR10         VAR.10        N        N
+     VAR11         VAR.11        N        N
+     VAR12         VAR.12        N        N
+     VAR13         VAR.13        N        N
+     VAR14         VAR.14        N        N
+     VAR15         VAR.15        N        N
+     VAR16         VAR.16        N        N
+     VAR17         VAR.17        N        N
+     VAR18         VAR.18        N        N
+     VAR19         VAR.19        N        N
+     VAR20         VAR.20        N        N
+
+
+
+
+
+ 
+   GLOBAL MATERIAL SETTINGS
+
+      Shell yield converg. accuracy:  High
+
+
+
+
+   MATERIALS
+
+
+
+                         MATERIAL NAME: RIGID-Concrete NL             
+
+
+                     Equation of State             Rigid                                                                           
+
+          Reference density                      (g/cm3   ) 2.30000E+00
+          Centre of Mass, X Coord.               (mm      ) 0.00000E+00
+          Centre of Mass, Y Coord.               (mm      ) 0.00000E+00
+          Centre of Mass, Z Coord.               (mm      ) 0.00000E+00
+          Mass                                   (mg      ) 0.00000E+00
+          Inertia IXX                            (mg.mm2  ) 0.00000E+00
+          Inertia IYY                            (mg.mm2  ) 0.00000E+00
+          Inertia IZZ                            (mg.mm2  ) 0.00000E+00
+          Inertia IXY                            (mg.mm2  ) 0.00000E+00
+          Inertia IYZ                            (mg.mm2  ) 0.00000E+00
+          Inertia IZX                            (mg.mm2  ) 0.00000E+00
+                  Constrain Rigid Body                    : No                                    
+                  Rigid Body Type                         : Multi-body                            
+                  Rigid Mesh Behaviour                    : Full Mesh                             
+
+
+                     Strength                      None                                                                            
+
+
+
+                     Failure                       None                                                                            
+
+
+
+                     Erosion                       None                                                                            
+
+
+
+                     Material Cutoffs              
+
+          Maximum Expansion                      (none    ) 1.00000E-01
+          Minimum Density Factor                 (none    ) 1.00000E-04
+          Minimum Density Factor (SPH)           (none    ) 2.00000E-01
+          Maximum Density Factor (SPH)           (none    ) 3.00000E+00
+          Minimum Soundspeed                     (m/s     ) 1.00000E-06
+          Maximum Soundspeed (SPH)               (m/s     ) 1.01000E+20
+          Maximum Temperature                    (K       ) 1.01000E+20
+
+
+           Reference: 
+                                                                                                                                                                                                                                                                
+
+
+           Notes: 
+                                                                                                                                                                                                                                                                
+
+
+                         MATERIAL NAME: Aluminum Alloy NL             
+
+
+                     Equation of State             Linear                                                                          
+
+          Reference density                      (g/cm3   ) 2.77000E+00
+          Bulk Modulus                           (kPa     ) 6.96078E+07
+          Reference Temperature                  (K       ) 2.95150E+02
+          Specific Heat                          (J/kgK   ) 8.75000E+02
+          Thermal Conductivity                   (J/mKs   ) 0.00000E+00
+
+
+                     Strength                      Bilinear Hardening                                                              
+
+          Shear Modulus                          (kPa     ) 2.66917E+07
+          Yield Stress                           (kPa     ) 2.80000E+05
+          Tangent Modulus                        (kPa     ) 5.00000E+05
+                  Hardening                               : Isotropic                             
+
+
+                     Failure                       None                                                                            
+
+
+
+                     Erosion                       None                                                                            
+
+
+
+                     Material Cutoffs              
+
+          Maximum Expansion                      (none    ) 1.00000E-01
+          Minimum Density Factor                 (none    ) 1.00000E-04
+          Minimum Density Factor (SPH)           (none    ) 2.00000E-01
+          Maximum Density Factor (SPH)           (none    ) 3.00000E+00
+          Minimum Soundspeed                     (m/s     ) 1.00000E-06
+          Maximum Soundspeed (SPH)               (m/s     ) 1.01000E+20
+          Maximum Temperature                    (K       ) 1.01000E+20
+
+
+           Reference: 
+                                                                                                                                                                                                                                                                
+
+
+           Notes: 
+                                                                                                                                                                                                                                                                
+
+
+
+
+
+
+
+
+
+ 
+   BOUNDARY CONDITIONS
+
+
+
+                     Fixed Support : General 3D Velocity                                             
+
+                  Constant X velocity  :  0.00000E+00
+                  Constant Y velocity  :  0.00000E+00
+                  Constant Z velocity  :  0.00000E+00
+           Constant ang. vel. about X  :  0.00000E+00
+           Constant ang. vel. about Y  :  0.00000E+00
+           Constant ang. vel. about Z  :  0.00000E+00
+
+
+
+
+
+
+
+
+
+ 
+     UNSTRUCTURED PARTS
+
+           PART                  NO. ELEMENTS         ELEMENT TYPE   ARTIFICIAL VISC.   HOURGLASS CONTROL     VISCOUS COEFF.   
+
+       1   Land                          7370            Shell 4          Yes           AD STANDARD            1.00000E-01
+       2   Deck                           354            Shell 4          Yes           AD STANDARD            1.00000E-01
+       2   Deck                            51            Shell 3          Yes           AD STANDARD            1.00000E-01
+       3   Rudder                         224            Shell 4          Yes           AD STANDARD            1.00000E-01
+       3   Rudder                          22            Shell 3          Yes           AD STANDARD            1.00000E-01
+       4   Engine                         574            Shell 4          Yes           AD STANDARD            1.00000E-01
+       5   Body                         18099            Shell 4          Yes           AD STANDARD            1.00000E-01
+       5   Body                           555            Shell 3          Yes           AD STANDARD            1.00000E-01
+
+           TOTAL NUMBER ELEMENTS:       27249
+           TOTAL NUMBER NODES:          27309
+
+
+
+
+     BODY CONTROL SPECIFICATION
+
+            
+
+       SHELL PART(S)
+
+           PART                  NO. SUBLAYERS         SHEAR CORRECTION         BWC WARP CORRECTION         THICKNESS UPDATE         INERTIA UPDATE         ARTIFICIAL VISC.   
+
+       1 Land                         3                   8.33300E-01                    YES                   NODAL                    RECOMPUTE                YES       
+       2 Deck                         3                   8.33300E-01                    YES                   NODAL                    RECOMPUTE                YES       
+       3 Rudder                       3                   8.33300E-01                    YES                   NODAL                    RECOMPUTE                YES       
+       4 Engine                       3                   8.33300E-01                    YES                   NODAL                    RECOMPUTE                YES       
+       5 Body                         3                   8.33300E-01                    YES                   NODAL                    RECOMPUTE                YES       
+            
+
+            
+
+   PART ACTIVATION / DEACTIVATION TIMES
+
+           PART           ACTIVATION   DEACTIVATION
+                             TIME          TIME
+
+
+
+
+
+ 
+   EDITS
+
+       EDIT FREQUENCY
+       EDIT TYPE   HOW DONE          START           END     INCREMENT
+
+       SAVE        by times    0.00000E+00   1.00000E+00   2.00000E-01
+       GRIDVAR     Never     
+       ENERGYSUM   by times    0.00000E+00   1.00000E+00   2.00000E-01
+       CYCSUM      Never     
+       HISTORY     by cycles             0      10000000             1
+       USER        Never     
+       FIELD       Never     
+
+ 
+   INTERACTIONS
+
+          Using trajectory contact:  Yes
+                            Method:  Penalty
+                   Sliding Surface:  Discrete
+                     Penalty Force:  Harmonic Mass
+           Group Contact Treatment:  Lumped
+            Shell thickness factor:  0.00000E+00
+            Full SPH radius (beta):  No        
+                  Search Algorithm:  Cube            
+              Retention of Inertia:  Yes       
+                  Self-interaction:  Yes       
+             Self-interaction Tol.:  2.00000E-01
+
+     Part Name       I-range             J-range             K-range
+     Land                                Active
+     Deck                                Active
+     Rudder                              Active
+     Engine                              Active
+     Body                                Active
+
+     No coefficients of friction have been specified
+
+
+
+
+
+ 
+
+ 
+   RIGID BODY PROPERTIES
+
+
+ 
+     RIGID BODY INERTIA PROPERTIES IN GLOBAL SYSTEM
+
+       MATERIAL          CoM X-Coord  CoM Y-Coord  CoM Z-Coord         MASS  Inertia IXX  Inertia IYY  Inertia IZZ  Inertia IXY  Inertia IYZ  Inertia IZX
+       RIGID-Concret     5.06433E-07  3.52841E+02 -7.24037E+01  4.74375E+07  2.70114E+12  1.00013E+12  3.68856E+12  0.00000E+00  5.93408E+10  0.00000E+00
+
+ 
+     RIGID BODY INERTIA PROPERTIES IN PRINCIPAL SYSTEM
+
+       MATERIAL          Inertia IP1  Inertia IP2  Inertia IP3          E11          E12          E13          E21          E22          E23          E31          E32          E33
+       RIGID-Concret     2.70114E+12  9.98826E+11  3.68987E+12  1.00000E+00  0.00000E+00  0.00000E+00  0.00000E+00 -9.99757E-01 -2.20566E-02  0.00000E+00  2.20566E-02 -9.99757E-01
+
+ 
+     RIGID BODY SOLVER OPTIONS
+
+       Transfer moments from beams/shells to rigid bodies :  Yes
+
+
+
+
+
+
+
+
+
+ 
+   BONDED CONTACT SUMMARY
+
+     Bonded Contact Penalty Factor (Default):      1.00000E-01
+                                                                                                                                             Number of Bonded Nodes
+                                            Bond Name                 Max Offset    Breakable     Behaviour        Penalty      Tolerance   Candidates       Actual    Bonded    Internal Bond Name
+     Contact Region                                                  1.00000E-04           No     Symmetric  Harmonic Mass   Min Distance          622            0     0.00%  BONDED -    1       
+     Contact Region 2                                                1.00000E-04           No     Symmetric  Harmonic Mass   Min Distance         2178            0     0.00%  BONDED -    2       
+     Bonded - Multiple To Body                                       1.00000E-04           No     Auto Asym  Harmonic Mass   Min Distance           26            0     0.00%  BONDED -    3       
+
+
+                                            Scope Definition:   
+     Contact Region                                             
+       Internal name: BONDED -    1       
+       Group(s):     
+                              BONDED- 2                                  303 Faces
+                              BONDED- 1                                  289 Faces
+     Contact Region 2                                           
+       Internal name: BONDED -    2       
+       Group(s):     
+                              BONDED- 4                                  378 Faces
+                              BONDED- 3                                 1598 Faces
+     Bonded - Multiple To Body                                  
+       Internal name: BONDED -    3       
+       Group(s):     
+                   Contact:   BONDED- 6                                   30 Nodes
+                   Target:    BONDED- 5                                  395 Faces
+
+
+
+
+
+CYCLE       0, TIME=  0.000E+00                                                                                  ENERGY SUMMARY EDIT
+ 
+
+
+ENERGY AND MOMENTUM PARTITIONING BY MATERIALS
+
+                                                         INTERNAL   KINETIC
+MATERIAL                                 MASS    VOLUME    ENERGY    ENERGY XMOMENTUM YMOMENTUM ZMOMENTUM
+
+RIGID-Concrete NL                   4.744E+07 2.063E+07 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00
+Aluminum Alloy NL                   1.455E+07 5.254E+06 0.000E+00 7.046E+06 0.000E+00 0.000E+00-1.409E+07
+---------------------------------------------------------------------------------------------------------
+TOTALS                              6.199E+07 2.588E+07 0.000E+00 7.046E+06 0.000E+00 0.000E+00-1.409E+07
+
+
+ENERGY AND MOMENTUM PARTITIONING BY PARTS
+
+                                                         INTERNAL   KINETIC                               HOURGLASS   CONTACT
+PART                                     MASS    VOLUME    ENERGY    ENERGY XMOMENTUM YMOMENTUM ZMOMENTUM    ENERGY    ENERGY
+
+Land                                4.744E+07 2.063E+07 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00
+Deck                                2.363E+05 8.529E+04 0.000E+00 1.181E+05 0.000E+00 0.000E+00-2.363E+05 0.000E+00 0.000E+00
+Rudder                              1.571E+05 5.670E+04 0.000E+00 7.853E+04 0.000E+00 0.000E+00-1.571E+05 0.000E+00 0.000E+00
+Engine                              4.264E+05 1.539E+05 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00
+Body                                1.373E+07 4.958E+06 0.000E+00 6.849E+06 0.000E+00 0.000E+00-1.370E+07 0.000E+00 0.000E+00
+-----------------------------------------------------------------------------------------------------------------------------
+TOTALS                              6.199E+07 2.588E+07 0.000E+00 7.046E+06 0.000E+00 0.000E+00-1.409E+07 0.000E+00 0.000E+00
+
+
+ENERGY AND MOMENTUM BALANCE
+
+INITIAL ENERGY  7.046E+06, X-MOM  0.000E+00, Y-MOM  0.000E+00, Z-MOM -1.409E+07
+EXTERNAL WORK   0.000E+00, X-IMP  0.000E+00, Y-IMP  0.000E+00, Z-IMP  0.000E+00
+CONTACT ENERGY  0.000E+00
+CURRENT ENERGY  7.046E+06, X-MOM  0.000E+00, Y-MOM  0.000E+00, Z-MOM -1.409E+07
+-------------------------------------------------------------------------------
+ERROR           0.000E+00         0.000E+00         0.000E+00         0.000E+00
+
+CYCLE    1047, TIME=  2.001E-01                                                                                  ENERGY SUMMARY EDIT
+ 
+
+
+ENERGY AND MOMENTUM PARTITIONING BY MATERIALS
+
+                                                         INTERNAL   KINETIC
+MATERIAL                                 MASS    VOLUME    ENERGY    ENERGY XMOMENTUM YMOMENTUM ZMOMENTUM
+
+RIGID-Concrete NL                   4.744E+07 2.063E+07 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00
+Aluminum Alloy NL                   1.455E+07 5.254E+06 1.007E+06 5.982E+06-5.218E-04 2.681E+04-1.288E+07
+---------------------------------------------------------------------------------------------------------
+TOTALS                              6.199E+07 2.588E+07 1.007E+06 5.982E+06-5.218E-04 2.681E+04-1.288E+07
+
+
+ENERGY AND MOMENTUM PARTITIONING BY PARTS
+
+                                                         INTERNAL   KINETIC                               HOURGLASS   CONTACT
+PART                                     MASS    VOLUME    ENERGY    ENERGY XMOMENTUM YMOMENTUM ZMOMENTUM    ENERGY    ENERGY
+
+Land                                4.744E+07 2.063E+07 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00
+Deck                                2.363E+05 8.529E+04 3.320E+02 1.236E+05-4.865E+01-1.529E+04-2.411E+05 1.536E+00 0.000E+00
+Rudder                              1.571E+05 5.670E+04 1.315E+03 4.522E+04 8.107E+02-2.079E+04-1.171E+05 1.040E+01 0.000E+00
+Engine                              4.264E+05 1.539E+05 6.656E+04 1.009E+05-8.383E+03 7.381E+03-2.669E+05 1.050E+03 2.280E+05
+Body                                1.373E+07 4.958E+06 9.389E+05 5.713E+06 7.621E+03 5.551E+04-1.225E+07 4.071E+04-2.758E+05
+-----------------------------------------------------------------------------------------------------------------------------
+TOTALS                              6.199E+07 2.588E+07 1.007E+06 5.982E+06-5.218E-04 2.681E+04-1.288E+07 4.177E+04-4.778E+04
+
+
+ENERGY AND MOMENTUM BALANCE
+
+INITIAL ENERGY  7.046E+06, X-MOM  0.000E+00, Y-MOM  0.000E+00, Z-MOM -1.409E+07
+EXTERNAL WORK   0.000E+00, X-IMP -4.360E-04, Y-IMP  2.681E+04, Z-IMP  1.215E+06
+CONTACT ENERGY -4.778E+04
+CURRENT ENERGY  6.989E+06, X-MOM -5.218E-04, Y-MOM  2.681E+04, Z-MOM -1.288E+07
+-------------------------------------------------------------------------------
+ERROR          -8.883E+03        -8.588E-05         5.906E-04         1.006E-07
+
+CYCLE    2115, TIME=  4.001E-01                                                                                  ENERGY SUMMARY EDIT
+ 
+
+
+ENERGY AND MOMENTUM PARTITIONING BY MATERIALS
+
+                                                         INTERNAL   KINETIC
+MATERIAL                                 MASS    VOLUME    ENERGY    ENERGY XMOMENTUM YMOMENTUM ZMOMENTUM
+
+RIGID-Concrete NL                   4.744E+07 2.063E+07 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00
+Aluminum Alloy NL                   1.455E+07 5.254E+06 2.272E+06 4.678E+06-6.530E-04 8.885E+04-1.006E+07
+---------------------------------------------------------------------------------------------------------
+TOTALS                              6.199E+07 2.588E+07 2.272E+06 4.678E+06-6.530E-04 8.885E+04-1.006E+07
+
+
+ENERGY AND MOMENTUM PARTITIONING BY PARTS
+
+                                                         INTERNAL   KINETIC                               HOURGLASS   CONTACT
+PART                                     MASS    VOLUME    ENERGY    ENERGY XMOMENTUM YMOMENTUM ZMOMENTUM    ENERGY    ENERGY
+
+Land                                4.744E+07 2.063E+07 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00
+Deck                                2.363E+05 8.529E+04 1.928E+03 1.514E+05-1.103E+03-4.965E+04-2.620E+05 4.283E+01-3.299E+02
+Rudder                              1.571E+05 5.670E+04 1.434E+03 6.607E+03-2.041E+03-3.178E+04-2.168E+04 2.524E+01 0.000E+00
+Engine                              4.264E+05 1.539E+05 1.538E+05 2.663E+04 1.874E+03 5.038E+04-6.982E+04 2.715E+03 4.735E+05
+Body                                1.373E+07 4.958E+06 2.114E+06 4.493E+06 1.271E+03 1.199E+05-9.711E+06 8.892E+04-5.566E+05
+-----------------------------------------------------------------------------------------------------------------------------
+TOTALS                              6.199E+07 2.588E+07 2.272E+06 4.678E+06-6.530E-04 8.885E+04-1.006E+07 9.170E+04-8.345E+04
+
+
+ENERGY AND MOMENTUM BALANCE
+
+INITIAL ENERGY  7.046E+06, X-MOM  0.000E+00, Y-MOM  0.000E+00, Z-MOM -1.409E+07
+EXTERNAL WORK   0.000E+00, X-IMP -5.672E-04, Y-IMP  8.885E+04, Z-IMP  4.027E+06
+CONTACT ENERGY -8.345E+04
+CURRENT ENERGY  6.950E+06, X-MOM -6.530E-04, Y-MOM  8.885E+04, Z-MOM -1.006E+07
+-------------------------------------------------------------------------------
+ERROR          -1.299E+04        -8.588E-05         5.906E-04         1.085E-07
+
+CYCLE    3188, TIME=  6.002E-01                                                                                  ENERGY SUMMARY EDIT
+ 
+
+
+ENERGY AND MOMENTUM PARTITIONING BY MATERIALS
+
+                                                         INTERNAL   KINETIC
+MATERIAL                                 MASS    VOLUME    ENERGY    ENERGY XMOMENTUM YMOMENTUM ZMOMENTUM
+
+RIGID-Concrete NL                   4.744E+07 2.063E+07 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00
+Aluminum Alloy NL                   1.455E+07 5.254E+06 2.461E+06 4.513E+06-7.947E-04 1.558E+05-7.029E+06
+---------------------------------------------------------------------------------------------------------
+TOTALS                              6.199E+07 2.588E+07 2.461E+06 4.513E+06-7.947E-04 1.558E+05-7.029E+06
+
+
+ENERGY AND MOMENTUM PARTITIONING BY PARTS
+
+                                                         INTERNAL   KINETIC                               HOURGLASS   CONTACT
+PART                                     MASS    VOLUME    ENERGY    ENERGY XMOMENTUM YMOMENTUM ZMOMENTUM    ENERGY    ENERGY
+
+Land                                4.744E+07 2.063E+07 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00
+Deck                                2.363E+05 8.529E+04 2.309E+03 1.808E+05-4.346E+02-7.526E+04-2.816E+05 3.798E+01-1.572E+03
+Rudder                              1.571E+05 5.670E+04 1.787E+03 1.492E+04-9.502E+02-2.584E+04 6.315E+04 3.803E+01 0.000E+00
+Engine                              4.264E+05 1.539E+05 1.663E+05 4.949E+04-1.520E+04 5.731E+04 1.162E+05 3.370E+03 3.698E+05
+Body                                1.373E+07 4.958E+06 2.291E+06 4.267E+06 1.659E+04 1.996E+05-6.927E+06 8.719E+04-4.244E+05
+-----------------------------------------------------------------------------------------------------------------------------
+TOTALS                              6.199E+07 2.588E+07 2.461E+06 4.513E+06-7.947E-04 1.558E+05-7.029E+06 9.064E+04-5.618E+04
+
+
+ENERGY AND MOMENTUM BALANCE
+
+INITIAL ENERGY  7.046E+06, X-MOM  0.000E+00, Y-MOM  0.000E+00, Z-MOM -1.409E+07
+EXTERNAL WORK   0.000E+00, X-IMP -7.088E-04, Y-IMP  1.558E+05, Z-IMP  7.063E+06
+CONTACT ENERGY -5.618E+04
+CURRENT ENERGY  6.974E+06, X-MOM -7.947E-04, Y-MOM  1.558E+05, Z-MOM -7.029E+06
+-------------------------------------------------------------------------------
+ERROR          -1.590E+04        -8.589E-05         5.906E-04         6.147E-08
+
+CYCLE    4256, TIME=  8.001E-01                                                                                  ENERGY SUMMARY EDIT
+ 
+
+
+ENERGY AND MOMENTUM PARTITIONING BY MATERIALS
+
+                                                         INTERNAL   KINETIC
+MATERIAL                                 MASS    VOLUME    ENERGY    ENERGY XMOMENTUM YMOMENTUM ZMOMENTUM
+
+RIGID-Concrete NL                   4.744E+07 2.063E+07 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00
+Aluminum Alloy NL                   1.455E+07 5.254E+06 1.625E+06 5.402E+06-9.006E-04 2.059E+05-4.760E+06
+---------------------------------------------------------------------------------------------------------
+TOTALS                              6.199E+07 2.588E+07 1.625E+06 5.402E+06-9.006E-04 2.059E+05-4.760E+06
+
+
+ENERGY AND MOMENTUM PARTITIONING BY PARTS
+
+                                                         INTERNAL   KINETIC                               HOURGLASS   CONTACT
+PART                                     MASS    VOLUME    ENERGY    ENERGY XMOMENTUM YMOMENTUM ZMOMENTUM    ENERGY    ENERGY
+
+Land                                4.744E+07 2.063E+07 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00
+Deck                                2.363E+05 8.529E+04 2.436E+03 1.921E+05 3.764E+03-9.415E+04-2.854E+05 3.678E+01-2.433E+03
+Rudder                              1.571E+05 5.670E+04 1.133E+03 3.954E+04-3.582E+02-3.843E+04 1.041E+05 3.691E+01 0.000E+00
+Engine                              4.264E+05 1.539E+05 8.745E+04 1.011E+05 9.177E+03 8.541E+04 1.884E+05 1.435E+03-7.035E+04
+Body                                1.373E+07 4.958E+06 1.534E+06 5.069E+06-1.258E+04 2.530E+05-4.767E+06 3.909E+04 7.638E+04
+-----------------------------------------------------------------------------------------------------------------------------
+TOTALS                              6.199E+07 2.588E+07 1.625E+06 5.402E+06-9.006E-04 2.059E+05-4.760E+06 4.060E+04 3.605E+03
+
+
+ENERGY AND MOMENTUM BALANCE
+
+INITIAL ENERGY  7.046E+06, X-MOM  0.000E+00, Y-MOM  0.000E+00, Z-MOM -1.409E+07
+EXTERNAL WORK   0.000E+00, X-IMP -8.147E-04, Y-IMP  2.059E+05, Z-IMP  9.332E+06
+CONTACT ENERGY  3.605E+03
+CURRENT ENERGY  7.028E+06, X-MOM -9.006E-04, Y-MOM  2.059E+05, Z-MOM -4.760E+06
+-------------------------------------------------------------------------------
+ERROR          -2.192E+04        -8.589E-05         5.906E-04         5.029E-08
+
+CYCLE    5326, TIME=  1.000E+00                                                                                  ENERGY SUMMARY EDIT
+ 
+
+
+ENERGY AND MOMENTUM PARTITIONING BY MATERIALS
+
+                                                         INTERNAL   KINETIC
+MATERIAL                                 MASS    VOLUME    ENERGY    ENERGY XMOMENTUM YMOMENTUM ZMOMENTUM
+
+RIGID-Concrete NL                   4.744E+07 2.063E+07 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00
+Aluminum Alloy NL                   1.455E+07 5.254E+06 1.225E+06 5.816E+06-9.299E-04 2.198E+05-4.131E+06
+---------------------------------------------------------------------------------------------------------
+TOTALS                              6.199E+07 2.588E+07 1.225E+06 5.816E+06-9.299E-04 2.198E+05-4.131E+06
+
+
+ENERGY AND MOMENTUM PARTITIONING BY PARTS
+
+                                                         INTERNAL   KINETIC                               HOURGLASS   CONTACT
+PART                                     MASS    VOLUME    ENERGY    ENERGY XMOMENTUM YMOMENTUM ZMOMENTUM    ENERGY    ENERGY
+
+Land                                4.744E+07 2.063E+07 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00
+Deck                                2.363E+05 8.529E+04 3.153E+03 1.769E+05-2.230E+03-9.352E+04-2.718E+05 4.405E+01-2.387E+03
+Rudder                              1.571E+05 5.670E+04 1.206E+03 3.406E+04 3.449E+03-2.703E+04 9.785E+04 2.805E+01 0.000E+00
+Engine                              4.264E+05 1.539E+05 8.085E+04 7.697E+04-1.389E+04 9.177E+04 1.278E+05 1.182E+03-1.597E+05
+Body                                1.373E+07 4.958E+06 1.140E+06 5.528E+06 1.267E+04 2.485E+05-4.085E+06 1.440E+04 1.885E+05
+-----------------------------------------------------------------------------------------------------------------------------
+TOTALS                              6.199E+07 2.588E+07 1.225E+06 5.816E+06-9.299E-04 2.198E+05-4.131E+06 1.565E+04 2.643E+04
+
+
+ENERGY AND MOMENTUM BALANCE
+
+INITIAL ENERGY  7.046E+06, X-MOM  0.000E+00, Y-MOM  0.000E+00, Z-MOM -1.409E+07
+EXTERNAL WORK   0.000E+00, X-IMP -8.440E-04, Y-IMP  2.198E+05, Z-IMP  9.961E+06
+CONTACT ENERGY  2.643E+04
+CURRENT ENERGY  7.042E+06, X-MOM -9.299E-04, Y-MOM  2.198E+05, Z-MOM -4.131E+06
+-------------------------------------------------------------------------------
+ERROR          -3.094E+04        -8.589E-05         5.906E-04        -1.248E-07
+ 
+ 
+SIMULATION ELAPSED TIME SUMMARY
+ 
+EXECUTION FROM CYCLE        0 TO     5326
+ELAPSED RUN TIME IN SOLVER  =      2.62042E+00 Minutes
+ELAPSED RUN TIME IN CONTACT =      6.16983E-01 Minutes
+ELAPSED RUN TIME IN EDITS   =      5.22217E-01 Minutes
+TOTAL ELAPSED RUN TIME      =      3.14263E+00 Minutes
+ 
+AUTODYN RAN OVER     4 WORKERS
+AUTODYN RAN USING DECOMPOSITION AUTO    
+
+AUTODYN RAN ON THE FOLLOWING MACHINES;
+
+-----------------------------------------------------------------------
+|    MACHINE NAME                  |     MASTER     |    WORKER(S)    |
+-----------------------------------------------------------------------
+|    LAPTOP-3LAU7EE6               |        1       |        4        |
+-----------------------------------------------------------------------
+

@@ -1,0 +1,76 @@
+# ---------------------------------------------------------------------------
+# Ansys Workbench solver payloads
+#
+# Each <project>.wbpj is paired with a <project>_files/ directory holding
+# geometry, mesh and result databases. Together they are ~700 MB across the six
+# projects here, they are opaque to Git, and they are fully regenerable by
+# re-solving. See README.md -> "What is and is not committed".
+# ---------------------------------------------------------------------------
+*_files/
+*.wbpj.lock
+*.wbpz
+
+# Result and database files, wherever they appear
+*.rst          # MAPDL nodal results
+*.rdb          # MAPDL restart database
+*.r0??         # MAPDL multiframe restart files
+*.esav
+*.emat
+*.full
+*.mode
+*.db
+*.dbb
+*.ldhi
+*.mntr
+*.stat
+*.err
+
+# Autodyn / Explicit Dynamics
+*.ad
+admodel.log
+
+# Fluent
+*.cas
+*.dat
+*.cas.h5
+*.dat.h5
+*.msh
+*.ip
+*.trn.gz
+cleanup*.bat
+
+# Workbench databases
+*.mechdb
+*.agdb
+*.mshdb
+*.dsdb
+*.engd
+*.acmo
+
+# Large solver input decks
+ds.dat
+act.dat
+file*.dat
+
+# Workbench scratch
+*.wbpj.tmp
+~*
+*.tmp
+.project_cache
+progress_files/
+session_files/
+dpall/
+
+# ---------------------------------------------------------------------------
+# Explicitly keep the artifacts the documentation is built from
+# ---------------------------------------------------------------------------
+!projects/*/artifacts/
+!projects/*/artifacts/**
+
+# OS / editor
+Thumbs.db
+desktop.ini
+.DS_Store
+*.swp
+.vscode/
+.idea/

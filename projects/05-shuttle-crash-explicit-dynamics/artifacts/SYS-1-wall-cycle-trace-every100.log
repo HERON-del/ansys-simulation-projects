@@ -1,0 +1,56 @@
+Checking model setup.....Please wait                                                                                                                                                                                                                            
+Cycle:        0, Time:  0.000E+00s, Progress:   0.00%, Time Inc.: 4.818E-08s @ element     151 in Part Rudder Est. Clock Time Remaining: -         
+Cycle:      100, Time:  1.999E-05s, Progress:   2.00%, Time Inc.: 2.153E-07s @ element     151 in Part Rudder Est. Clock Time Remaining: 1.9 mins  
+Cycle:      200, Time:  3.995E-05s, Progress:   3.99%, Time Inc.: 2.153E-07s @ element     151 in Part Rudder Est. Clock Time Remaining: 95s       
+Cycle:      300, Time:  6.148E-05s, Progress:   6.15%, Time Inc.: 2.153E-07s @ element     151 in Part Rudder Est. Clock Time Remaining: 85s       
+Cycle:      400, Time:  8.174E-05s, Progress:   8.17%, Time Inc.: 1.808E-07s @ element     151 in Part Rudder Est. Clock Time Remaining: 75s       
+Cycle:      500, Time:  1.009E-04s, Progress:  10.09%, Time Inc.: 2.153E-07s @ element     151 in Part Rudder Est. Clock Time Remaining: 71s       
+Cycle:      600, Time:  1.207E-04s, Progress:  12.07%, Time Inc.: 2.153E-07s @ element     151 in Part Rudder Est. Clock Time Remaining: 66s       
+Cycle:      700, Time:  1.402E-04s, Progress:  14.02%, Time Inc.: 1.808E-07s @ element     151 in Part Rudder Est. Clock Time Remaining: 62s       
+Cycle:      800, Time:  1.598E-04s, Progress:  15.98%, Time Inc.: 1.808E-07s @ element     151 in Part Rudder Est. Clock Time Remaining: 61s       
+Cycle:      900, Time:  1.790E-04s, Progress:  17.90%, Time Inc.: 2.153E-07s @ element     151 in Part Rudder Est. Clock Time Remaining: 58s       
+Cycle:     1000, Time:  1.987E-04s, Progress:  19.87%, Time Inc.: 1.989E-07s @ element     151 in Part Rudder Est. Clock Time Remaining: 57s       
+Cycle:     1100, Time:  2.180E-04s, Progress:  21.80%, Time Inc.: 1.808E-07s @ element     151 in Part Rudder Est. Clock Time Remaining: 58s       
+Cycle:     1200, Time:  2.375E-04s, Progress:  23.75%, Time Inc.: 2.153E-07s @ element     151 in Part Rudder Est. Clock Time Remaining: 55s       
+Cycle:     1300, Time:  2.568E-04s, Progress:  25.68%, Time Inc.: 2.153E-07s @ element     151 in Part Rudder Est. Clock Time Remaining: 53s       
+Cycle:     1400, Time:  2.766E-04s, Progress:  27.66%, Time Inc.: 1.808E-07s @ element     151 in Part Rudder Est. Clock Time Remaining: 51s       
+Cycle:     1500, Time:  2.961E-04s, Progress:  29.61%, Time Inc.: 1.808E-07s @ element     151 in Part Rudder Est. Clock Time Remaining: 48s       
+Cycle:     1600, Time:  3.154E-04s, Progress:  31.54%, Time Inc.: 1.808E-07s @ element     151 in Part Rudder Est. Clock Time Remaining: 47s       
+Cycle:     1700, Time:  3.353E-04s, Progress:  33.53%, Time Inc.: 1.808E-07s @ element     151 in Part Rudder Est. Clock Time Remaining: 44s       
+Cycle:     1800, Time:  3.544E-04s, Progress:  35.44%, Time Inc.: 1.808E-07s @ element     151 in Part Rudder Est. Clock Time Remaining: 44s       
+Cycle:     1900, Time:  3.749E-04s, Progress:  37.49%, Time Inc.: 1.808E-07s @ element     151 in Part Rudder Est. Clock Time Remaining: 44s       
+Cycle:     2000, Time:  3.933E-04s, Progress:  39.33%, Time Inc.: 2.153E-07s @ element     151 in Part Rudder Est. Clock Time Remaining: 44s       
+Cycle:     2100, Time:  4.138E-04s, Progress:  41.38%, Time Inc.: 1.808E-07s @ element     151 in Part Rudder Est. Clock Time Remaining: 43s       
+Cycle:     2200, Time:  4.332E-04s, Progress:  43.32%, Time Inc.: 2.153E-07s @ element     151 in Part Rudder Est. Clock Time Remaining: 41s       
+Cycle:     2300, Time:  4.529E-04s, Progress:  45.29%, Time Inc.: 1.808E-07s @ element     151 in Part Rudder Est. Clock Time Remaining: 40s       
+Cycle:     2400, Time:  4.725E-04s, Progress:  47.25%, Time Inc.: 1.808E-07s @ element     151 in Part Rudder Est. Clock Time Remaining: 38s       
+Cycle:     2500, Time:  4.906E-04s, Progress:  49.06%, Time Inc.: 1.808E-07s @ element     151 in Part Rudder Est. Clock Time Remaining: 36s       
+Cycle:     2600, Time:  5.099E-04s, Progress:  50.99%, Time Inc.: 2.153E-07s @ element     151 in Part Rudder Est. Clock Time Remaining: 35s       
+Cycle:     2700, Time:  5.308E-04s, Progress:  53.08%, Time Inc.: 1.808E-07s @ element     151 in Part Rudder Est. Clock Time Remaining: 33s       
+Cycle:     2800, Time:  5.489E-04s, Progress:  54.89%, Time Inc.: 1.808E-07s @ element     151 in Part Rudder Est. Clock Time Remaining: 31s       
+Cycle:     2900, Time:  5.693E-04s, Progress:  56.93%, Time Inc.: 1.808E-07s @ element     151 in Part Rudder Est. Clock Time Remaining: 29s       
+Cycle:     3000, Time:  5.892E-04s, Progress:  58.92%, Time Inc.: 1.808E-07s @ element     151 in Part Rudder Est. Clock Time Remaining: 28s       
+Cycle:     3100, Time:  6.073E-04s, Progress:  60.73%, Time Inc.: 1.808E-07s @ element     151 in Part Rudder Est. Clock Time Remaining: 27s       
+Cycle:     3200, Time:  6.280E-04s, Progress:  62.80%, Time Inc.: 1.808E-07s @ element     151 in Part Rudder Est. Clock Time Remaining: 25s       
+Cycle:     3300, Time:  6.477E-04s, Progress:  64.77%, Time Inc.: 1.808E-07s @ element     151 in Part Rudder Est. Clock Time Remaining: 23s       
+Cycle:     3400, Time:  6.658E-04s, Progress:  66.58%, Time Inc.: 1.989E-07s @ element     151 in Part Rudder Est. Clock Time Remaining: 22s       
+Cycle:     3500, Time:  6.868E-04s, Progress:  68.68%, Time Inc.: 1.808E-07s @ element     151 in Part Rudder Est. Clock Time Remaining: 20s       
+Cycle:     3600, Time:  7.060E-04s, Progress:  70.60%, Time Inc.: 2.153E-07s @ element     151 in Part Rudder Est. Clock Time Remaining: 19s       
+Cycle:     3700, Time:  7.272E-04s, Progress:  72.72%, Time Inc.: 1.808E-07s @ element     151 in Part Rudder Est. Clock Time Remaining: 17s       
+Cycle:     3800, Time:  7.465E-04s, Progress:  74.65%, Time Inc.: 2.153E-07s @ element     151 in Part Rudder Est. Clock Time Remaining: 16s       
+Cycle:     3900, Time:  7.664E-04s, Progress:  76.64%, Time Inc.: 1.808E-07s @ element     151 in Part Rudder Est. Clock Time Remaining: 15s       
+Cycle:     4000, Time:  7.861E-04s, Progress:  78.61%, Time Inc.: 1.808E-07s @ element     151 in Part Rudder Est. Clock Time Remaining: 13s       
+Cycle:     4100, Time:  8.062E-04s, Progress:  80.62%, Time Inc.: 2.153E-07s @ element     151 in Part Rudder Est. Clock Time Remaining: 12s       
+Cycle:     4200, Time:  8.243E-04s, Progress:  82.43%, Time Inc.: 1.808E-07s @ element     151 in Part Rudder Est. Clock Time Remaining: 11s       
+Cycle:     4300, Time:  8.444E-04s, Progress:  84.44%, Time Inc.: 1.808E-07s @ element     151 in Part Rudder Est. Clock Time Remaining: 9s        
+Cycle:     4400, Time:  8.643E-04s, Progress:  86.43%, Time Inc.: 2.153E-07s @ element     151 in Part Rudder Est. Clock Time Remaining: 8s        
+Cycle:     4500, Time:  8.835E-04s, Progress:  88.35%, Time Inc.: 1.808E-07s @ element     151 in Part Rudder Est. Clock Time Remaining: 7s        
+Cycle:     4600, Time:  9.030E-04s, Progress:  90.30%, Time Inc.: 2.153E-07s @ element     151 in Part Rudder Est. Clock Time Remaining: 6s        
+Cycle:     4700, Time:  9.219E-04s, Progress:  92.19%, Time Inc.: 1.808E-07s @ element     151 in Part Rudder Est. Clock Time Remaining: 4s        
+Cycle:     4800, Time:  9.399E-04s, Progress:  93.99%, Time Inc.: 1.808E-07s @ element     151 in Part Rudder Est. Clock Time Remaining: 3s        
+Cycle:     4900, Time:  9.592E-04s, Progress:  95.92%, Time Inc.: 1.808E-07s @ element     151 in Part Rudder Est. Clock Time Remaining: 2s        
+Cycle:     5000, Time:  9.792E-04s, Progress:  97.92%, Time Inc.: 1.808E-07s @ element     151 in Part Rudder Est. Clock Time Remaining: 1s        
+Cycle:     5100, Time:  9.983E-04s, Progress:  99.83%, Time Inc.: 2.153E-07s @ element     151 in Part Rudder Est. Clock Time Remaining: 0s        
+                                                                                                                                                                                                                                                                
+ ********************************************                                                                                                                                                                                                                   
+                                                                                                                                                                                                                                                                

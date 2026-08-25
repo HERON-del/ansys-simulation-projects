@@ -1,0 +1,58 @@
+Checking model setup.....Please wait                                                                                                                                                                                                                            
+Cycle:        0, Time:  0.000E+00s, Progress:   0.00%, Time Inc.: 5.642E-08s @ element    7456 in Part Deck Est. Clock Time Remaining: -         
+Cycle:      100, Time:  1.860E-05s, Progress:   1.86%, Time Inc.: 1.963E-07s @ element    7456 in Part Deck Est. Clock Time Remaining: 3.3 mins  
+Cycle:      200, Time:  3.757E-05s, Progress:   3.76%, Time Inc.: 1.963E-07s @ element    7456 in Part Deck Est. Clock Time Remaining: 2.9 mins  
+Cycle:      300, Time:  5.578E-05s, Progress:   5.58%, Time Inc.: 1.787E-07s @ element    7456 in Part Deck Est. Clock Time Remaining: 3.2 mins  
+Cycle:      400, Time:  7.466E-05s, Progress:   7.47%, Time Inc.: 1.963E-07s @ element    7456 in Part Deck Est. Clock Time Remaining: 2.9 mins  
+Cycle:      500, Time:  9.355E-05s, Progress:   9.36%, Time Inc.: 1.963E-07s @ element    7456 in Part Deck Est. Clock Time Remaining: 2.8 mins  
+Cycle:      600, Time:  1.132E-04s, Progress:  11.32%, Time Inc.: 1.963E-07s @ element    7456 in Part Deck Est. Clock Time Remaining: 2.7 mins  
+Cycle:      700, Time:  1.328E-04s, Progress:  13.28%, Time Inc.: 1.963E-07s @ element    7456 in Part Deck Est. Clock Time Remaining: 2.6 mins  
+Cycle:      800, Time:  1.521E-04s, Progress:  15.21%, Time Inc.: 1.963E-07s @ element    7456 in Part Deck Est. Clock Time Remaining: 2.6 mins  
+Cycle:      900, Time:  1.712E-04s, Progress:  17.12%, Time Inc.: 1.963E-07s @ element    7456 in Part Deck Est. Clock Time Remaining: 2.5 mins  
+Cycle:     1000, Time:  1.908E-04s, Progress:  19.08%, Time Inc.: 1.963E-07s @ element    7456 in Part Deck Est. Clock Time Remaining: 2.4 mins  
+Cycle:     1100, Time:  2.096E-04s, Progress:  20.96%, Time Inc.: 1.787E-07s @ element    7456 in Part Deck Est. Clock Time Remaining: 2.5 mins  
+Cycle:     1200, Time:  2.285E-04s, Progress:  22.85%, Time Inc.: 1.787E-07s @ element    7456 in Part Deck Est. Clock Time Remaining: 2.4 mins  
+Cycle:     1300, Time:  2.474E-04s, Progress:  24.74%, Time Inc.: 1.963E-07s @ element    7456 in Part Deck Est. Clock Time Remaining: 2.3 mins  
+Cycle:     1400, Time:  2.657E-04s, Progress:  26.57%, Time Inc.: 1.963E-07s @ element    7456 in Part Deck Est. Clock Time Remaining: 2.2 mins  
+Cycle:     1500, Time:  2.844E-04s, Progress:  28.44%, Time Inc.: 1.787E-07s @ element    7456 in Part Deck Est. Clock Time Remaining: 2.1 mins  
+Cycle:     1600, Time:  3.032E-04s, Progress:  30.32%, Time Inc.: 1.963E-07s @ element    7456 in Part Deck Est. Clock Time Remaining: 2.1 mins  
+Cycle:     1700, Time:  3.221E-04s, Progress:  32.21%, Time Inc.: 1.787E-07s @ element    7456 in Part Deck Est. Clock Time Remaining: 2.0 mins  
+Cycle:     1800, Time:  3.405E-04s, Progress:  34.05%, Time Inc.: 1.787E-07s @ element    7456 in Part Deck Est. Clock Time Remaining: 1.9 mins  
+Cycle:     1900, Time:  3.595E-04s, Progress:  35.95%, Time Inc.: 1.963E-07s @ element    7456 in Part Deck Est. Clock Time Remaining: 1.9 mins  
+Cycle:     2000, Time:  3.784E-04s, Progress:  37.84%, Time Inc.: 1.963E-07s @ element    7456 in Part Deck Est. Clock Time Remaining: 1.8 mins  
+Cycle:     2100, Time:  3.972E-04s, Progress:  39.72%, Time Inc.: 1.787E-07s @ element    7456 in Part Deck Est. Clock Time Remaining: 1.8 mins  
+Cycle:     2200, Time:  4.155E-04s, Progress:  41.55%, Time Inc.: 1.787E-07s @ element    7456 in Part Deck Est. Clock Time Remaining: 1.8 mins  
+Cycle:     2300, Time:  4.348E-04s, Progress:  43.48%, Time Inc.: 1.963E-07s @ element    7456 in Part Deck Est. Clock Time Remaining: 1.7 mins  
+Cycle:     2400, Time:  4.536E-04s, Progress:  45.36%, Time Inc.: 1.963E-07s @ element    7456 in Part Deck Est. Clock Time Remaining: 1.7 mins  
+Cycle:     2500, Time:  4.719E-04s, Progress:  47.19%, Time Inc.: 1.787E-07s @ element    7456 in Part Deck Est. Clock Time Remaining: 96s       
+Cycle:     2600, Time:  4.907E-04s, Progress:  49.07%, Time Inc.: 1.787E-07s @ element    7456 in Part Deck Est. Clock Time Remaining: 92s       
+Cycle:     2700, Time:  5.089E-04s, Progress:  50.89%, Time Inc.: 1.963E-07s @ element    7456 in Part Deck Est. Clock Time Remaining: 90s       
+Cycle:     2800, Time:  5.280E-04s, Progress:  52.80%, Time Inc.: 1.787E-07s @ element    7456 in Part Deck Est. Clock Time Remaining: 86s       
+Cycle:     2900, Time:  5.469E-04s, Progress:  54.69%, Time Inc.: 1.787E-07s @ element    7456 in Part Deck Est. Clock Time Remaining: 82s       
+Cycle:     3000, Time:  5.648E-04s, Progress:  56.48%, Time Inc.: 1.787E-07s @ element    7456 in Part Deck Est. Clock Time Remaining: 79s       
+Cycle:     3100, Time:  5.835E-04s, Progress:  58.35%, Time Inc.: 1.963E-07s @ element    7456 in Part Deck Est. Clock Time Remaining: 75s       
+Cycle:     3200, Time:  6.025E-04s, Progress:  60.25%, Time Inc.: 1.963E-07s @ element    7456 in Part Deck Est. Clock Time Remaining: 73s       
+Cycle:     3300, Time:  6.219E-04s, Progress:  62.19%, Time Inc.: 1.787E-07s @ element    7456 in Part Deck Est. Clock Time Remaining: 69s       
+Cycle:     3400, Time:  6.403E-04s, Progress:  64.03%, Time Inc.: 1.963E-07s @ element    7456 in Part Deck Est. Clock Time Remaining: 65s       
+Cycle:     3500, Time:  6.583E-04s, Progress:  65.83%, Time Inc.: 1.963E-07s @ element    7456 in Part Deck Est. Clock Time Remaining: 62s       
+Cycle:     3600, Time:  6.772E-04s, Progress:  67.72%, Time Inc.: 1.787E-07s @ element    7456 in Part Deck Est. Clock Time Remaining: 58s       
+Cycle:     3700, Time:  6.964E-04s, Progress:  69.64%, Time Inc.: 1.963E-07s @ element    7456 in Part Deck Est. Clock Time Remaining: 55s       
+Cycle:     3800, Time:  7.154E-04s, Progress:  71.54%, Time Inc.: 1.787E-07s @ element    7456 in Part Deck Est. Clock Time Remaining: 52s       
+Cycle:     3900, Time:  7.344E-04s, Progress:  73.44%, Time Inc.: 1.963E-07s @ element    7456 in Part Deck Est. Clock Time Remaining: 48s       
+Cycle:     4000, Time:  7.525E-04s, Progress:  75.25%, Time Inc.: 1.787E-07s @ element    7456 in Part Deck Est. Clock Time Remaining: 45s       
+Cycle:     4100, Time:  7.705E-04s, Progress:  77.05%, Time Inc.: 1.787E-07s @ element    7456 in Part Deck Est. Clock Time Remaining: 42s       
+Cycle:     4200, Time:  7.899E-04s, Progress:  78.99%, Time Inc.: 1.963E-07s @ element    7456 in Part Deck Est. Clock Time Remaining: 38s       
+Cycle:     4300, Time:  8.087E-04s, Progress:  80.87%, Time Inc.: 1.787E-07s @ element    7456 in Part Deck Est. Clock Time Remaining: 35s       
+Cycle:     4400, Time:  8.265E-04s, Progress:  82.65%, Time Inc.: 1.787E-07s @ element    7456 in Part Deck Est. Clock Time Remaining: 32s       
+Cycle:     4500, Time:  8.451E-04s, Progress:  84.51%, Time Inc.: 1.787E-07s @ element    7456 in Part Deck Est. Clock Time Remaining: 28s       
+Cycle:     4600, Time:  8.640E-04s, Progress:  86.40%, Time Inc.: 1.787E-07s @ element    7456 in Part Deck Est. Clock Time Remaining: 25s       
+Cycle:     4700, Time:  8.831E-04s, Progress:  88.31%, Time Inc.: 1.963E-07s @ element    7456 in Part Deck Est. Clock Time Remaining: 21s       
+Cycle:     4800, Time:  9.016E-04s, Progress:  90.16%, Time Inc.: 1.787E-07s @ element    7456 in Part Deck Est. Clock Time Remaining: 18s       
+Cycle:     4900, Time:  9.197E-04s, Progress:  91.97%, Time Inc.: 1.787E-07s @ element    7456 in Part Deck Est. Clock Time Remaining: 14s       
+Cycle:     5000, Time:  9.379E-04s, Progress:  93.79%, Time Inc.: 1.963E-07s @ element    7456 in Part Deck Est. Clock Time Remaining: 11s       
+Cycle:     5100, Time:  9.575E-04s, Progress:  95.75%, Time Inc.: 1.963E-07s @ element    7456 in Part Deck Est. Clock Time Remaining: 7s        
+Cycle:     5200, Time:  9.763E-04s, Progress:  97.63%, Time Inc.: 1.787E-07s @ element    7456 in Part Deck Est. Clock Time Remaining: 4s        
+Cycle:     5300, Time:  9.954E-04s, Progress:  99.54%, Time Inc.: 1.787E-07s @ element    7456 in Part Deck Est. Clock Time Remaining: 0s        
+                                                                                                                                                                                                                                                                
+ ********************************************                                                                                                                                                                                                                   
+                                                                                                                                                                                                                                                                
