@@ -113,6 +113,24 @@ Three findings from the logs that are worth acting on:
    (17,017 vs 29,988 elements), so the material comparison is confounded with a
    discretisation effect.
 
+## Redactions
+
+The solver artifacts in `projects/*/artifacts/` are the real files produced by
+Ansys, with exactly two substitutions applied before this repository was first
+published:
+
+| Original | Replaced with | Where |
+|---|---|---|
+| Ansys licence/customer number | `XXXXXXXX` | MAPDL banner lines in the six `solve.out` files (34 occurrences) |
+| Machine hostname | `WORKSTATION-01` | MAPDL and Autodyn banners, the Fluent transcript, and the project 06 docs that quote it |
+
+No mesh statistics, timings, frequencies, load multipliers, cycle counts or
+solver settings were altered. Every number quoted in a `README.md` or `LOG.md`
+still matches its artifact byte-for-byte.
+
+Local Windows user paths were deliberately left intact: the repository is
+published under that name anyway, so stripping it would achieve nothing.
+
 ## Licence
 
 See [`LICENSE`](LICENSE). Note that the licence covers this repository's
