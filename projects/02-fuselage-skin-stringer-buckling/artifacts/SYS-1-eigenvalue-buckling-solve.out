@@ -215,7 +215,7 @@
 
  *** MAPDL - ENGINEERING ANALYSIS SYSTEM  RELEASE 2026 R1          26.1     ***
  Ansys Mechanical Enterprise Academic Student      
- 01055371  VERSION=WINDOWS x64   13:57:00  AUG 12, 2026 Elapsed Time=      6.092
+ XXXXXXXX  VERSION=WINDOWS x64   13:57:00  AUG 12, 2026 Elapsed Time=      6.092
 
  Eigenvalue Buckling Analysis of a Fuselage Skin with Stringers--Eigenvalue Buc
 
@@ -1015,7 +1015,7 @@
 
  *** MAPDL - ENGINEERING ANALYSIS SYSTEM  RELEASE 2026 R1          26.1     ***
  Ansys Mechanical Enterprise Academic Student      
- 01055371  VERSION=WINDOWS x64   13:57:03  AUG 12, 2026 Elapsed Time=      8.921
+ XXXXXXXX  VERSION=WINDOWS x64   13:57:03  AUG 12, 2026 Elapsed Time=      8.921
 
  Eigenvalue Buckling Analysis of a Fuselage Skin with Stringers--Eigenvalue Buc
 
@@ -1533,7 +1533,7 @@
 
  *** MAPDL - ENGINEERING ANALYSIS SYSTEM  RELEASE 2026 R1          26.1     ***
  Ansys Mechanical Enterprise Academic Student      
- 01055371  VERSION=WINDOWS x64   13:57:14  AUG 12, 2026 Elapsed Time=     20.311
+ XXXXXXXX  VERSION=WINDOWS x64   13:57:14  AUG 12, 2026 Elapsed Time=     20.311
 
  Eigenvalue Buckling Analysis of a Fuselage Skin with Stringers--Eigenvalue Buc
 
@@ -2355,7 +2355,7 @@
 
  *** MAPDL - ENGINEERING ANALYSIS SYSTEM  RELEASE 2026 R1          26.1     ***
  Ansys Mechanical Enterprise Academic Student      
- 01055371  VERSION=WINDOWS x64   13:57:17  AUG 12, 2026 Elapsed Time=     22.723
+ XXXXXXXX  VERSION=WINDOWS x64   13:57:17  AUG 12, 2026 Elapsed Time=     22.723
 
  Eigenvalue Buckling Analysis of a Fuselage Skin with Stringers--Eigenvalue Buc
 
@@ -2449,10 +2449,10 @@ Input File: dummy.dat
 
   Core                Machine Name   Working Directory
  -----------------------------------------------------
-     0             LAPTOP-3LAU7EE6   C:\Users\Ayush Aryan\Downloads\_ProjectScratch\Scr4783
-     1             LAPTOP-3LAU7EE6   C:\Users\Ayush Aryan\Downloads\_ProjectScratch\Scr4783
-     2             LAPTOP-3LAU7EE6   C:\Users\Ayush Aryan\Downloads\_ProjectScratch\Scr4783
-     3             LAPTOP-3LAU7EE6   C:\Users\Ayush Aryan\Downloads\_ProjectScratch\Scr4783
+     0             WORKSTATION-01   C:\Users\Ayush Aryan\Downloads\_ProjectScratch\Scr4783
+     1             WORKSTATION-01   C:\Users\Ayush Aryan\Downloads\_ProjectScratch\Scr4783
+     2             WORKSTATION-01   C:\Users\Ayush Aryan\Downloads\_ProjectScratch\Scr4783
+     3             WORKSTATION-01   C:\Users\Ayush Aryan\Downloads\_ProjectScratch\Scr4783
  
 Latency time from master to core     1 =    5.489 microseconds
 Latency time from master to core     2 =    5.480 microseconds

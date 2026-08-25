@@ -178,7 +178,7 @@
 
  *** MAPDL - ENGINEERING ANALYSIS SYSTEM  RELEASE 2026 R1          26.1     ***
  Ansys Mechanical Enterprise Academic Student      
- 01055371  VERSION=WINDOWS x64   23:42:53  AUG 04, 2026 Elapsed Time=      5.541
+ XXXXXXXX  VERSION=WINDOWS x64   23:42:53  AUG 04, 2026 Elapsed Time=      5.541
 
  fuselage--Static Structural (A5)                                              
 
@@ -422,7 +422,7 @@
 
  *** MAPDL - ENGINEERING ANALYSIS SYSTEM  RELEASE 2026 R1          26.1     ***
  Ansys Mechanical Enterprise Academic Student      
- 01055371  VERSION=WINDOWS x64   23:42:54  AUG 04, 2026 Elapsed Time=      7.011
+ XXXXXXXX  VERSION=WINDOWS x64   23:42:54  AUG 04, 2026 Elapsed Time=      7.011
 
  fuselage--Static Structural (A5)                                              
 
@@ -684,7 +684,7 @@
 
  *** MAPDL - ENGINEERING ANALYSIS SYSTEM  RELEASE 2026 R1          26.1     ***
  Ansys Mechanical Enterprise Academic Student      
- 01055371  VERSION=WINDOWS x64   23:43:00  AUG 04, 2026 Elapsed Time=     12.503
+ XXXXXXXX  VERSION=WINDOWS x64   23:43:00  AUG 04, 2026 Elapsed Time=     12.503
 
  fuselage--Static Structural (A5)                                              
 
@@ -766,7 +766,7 @@
 
  *** MAPDL - ENGINEERING ANALYSIS SYSTEM  RELEASE 2026 R1          26.1     ***
  Ansys Mechanical Enterprise Academic Student      
- 01055371  VERSION=WINDOWS x64   23:43:01  AUG 04, 2026 Elapsed Time=     14.066
+ XXXXXXXX  VERSION=WINDOWS x64   23:43:01  AUG 04, 2026 Elapsed Time=     14.066
 
  fuselage--Static Structural (A5)                                              
 
@@ -848,7 +848,7 @@
 
  *** MAPDL - ENGINEERING ANALYSIS SYSTEM  RELEASE 2026 R1          26.1     ***
  Ansys Mechanical Enterprise Academic Student      
- 01055371  VERSION=WINDOWS x64   23:43:03  AUG 04, 2026 Elapsed Time=     15.521
+ XXXXXXXX  VERSION=WINDOWS x64   23:43:03  AUG 04, 2026 Elapsed Time=     15.521
 
  fuselage--Static Structural (A5)                                              
 
@@ -930,7 +930,7 @@
 
  *** MAPDL - ENGINEERING ANALYSIS SYSTEM  RELEASE 2026 R1          26.1     ***
  Ansys Mechanical Enterprise Academic Student      
- 01055371  VERSION=WINDOWS x64   23:43:04  AUG 04, 2026 Elapsed Time=     16.991
+ XXXXXXXX  VERSION=WINDOWS x64   23:43:04  AUG 04, 2026 Elapsed Time=     16.991
 
  fuselage--Static Structural (A5)                                              
 
@@ -977,7 +977,7 @@
 
  *** MAPDL - ENGINEERING ANALYSIS SYSTEM  RELEASE 2026 R1          26.1     ***
  Ansys Mechanical Enterprise Academic Student      
- 01055371  VERSION=WINDOWS x64   23:43:06  AUG 04, 2026 Elapsed Time=     18.813
+ XXXXXXXX  VERSION=WINDOWS x64   23:43:06  AUG 04, 2026 Elapsed Time=     18.813
 
  fuselage--Static Structural (A5)                                              
 
@@ -1078,10 +1078,10 @@ Input File: dummy.dat
 
   Core                Machine Name   Working Directory
  -----------------------------------------------------
-     0             LAPTOP-3LAU7EE6   C:\Users\Ayush Aryan\Downloads\_ProjectScratch\Scr6339
-     1             LAPTOP-3LAU7EE6   C:\Users\Ayush Aryan\Downloads\_ProjectScratch\Scr6339
-     2             LAPTOP-3LAU7EE6   C:\Users\Ayush Aryan\Downloads\_ProjectScratch\Scr6339
-     3             LAPTOP-3LAU7EE6   C:\Users\Ayush Aryan\Downloads\_ProjectScratch\Scr6339
+     0             WORKSTATION-01   C:\Users\Ayush Aryan\Downloads\_ProjectScratch\Scr6339
+     1             WORKSTATION-01   C:\Users\Ayush Aryan\Downloads\_ProjectScratch\Scr6339
+     2             WORKSTATION-01   C:\Users\Ayush Aryan\Downloads\_ProjectScratch\Scr6339
+     3             WORKSTATION-01   C:\Users\Ayush Aryan\Downloads\_ProjectScratch\Scr6339
  
 Latency time from master to core     1 =    5.625 microseconds
 Latency time from master to core     2 =    6.358 microseconds

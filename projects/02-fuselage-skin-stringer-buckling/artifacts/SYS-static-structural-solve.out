@@ -167,7 +167,7 @@
 
  *** MAPDL - ENGINEERING ANALYSIS SYSTEM  RELEASE 2026 R1          26.1     ***
  Ansys Mechanical Enterprise Academic Student      
- 01055371  VERSION=WINDOWS x64   13:56:12  AUG 12, 2026 Elapsed Time=      6.765
+ XXXXXXXX  VERSION=WINDOWS x64   13:56:12  AUG 12, 2026 Elapsed Time=      6.765
 
  Eigenvalue Buckling Analysis of a Fuselage Skin with Stringers--Static Structu
 
@@ -1500,7 +1500,7 @@
 
  *** MAPDL - ENGINEERING ANALYSIS SYSTEM  RELEASE 2026 R1          26.1     ***
  Ansys Mechanical Enterprise Academic Student      
- 01055371  VERSION=WINDOWS x64   13:56:13  AUG 12, 2026 Elapsed Time=      8.399
+ XXXXXXXX  VERSION=WINDOWS x64   13:56:13  AUG 12, 2026 Elapsed Time=      8.399
 
  Eigenvalue Buckling Analysis of a Fuselage Skin with Stringers--Static Structu
 
@@ -5813,7 +5813,7 @@
 
  *** MAPDL - ENGINEERING ANALYSIS SYSTEM  RELEASE 2026 R1          26.1     ***
  Ansys Mechanical Enterprise Academic Student      
- 01055371  VERSION=WINDOWS x64   13:56:21  AUG 12, 2026 Elapsed Time=     16.201
+ XXXXXXXX  VERSION=WINDOWS x64   13:56:21  AUG 12, 2026 Elapsed Time=     16.201
 
  Eigenvalue Buckling Analysis of a Fuselage Skin with Stringers--Static Structu
 
@@ -5905,10 +5905,10 @@ Input File: dummy.dat
 
   Core                Machine Name   Working Directory
  -----------------------------------------------------
-     0             LAPTOP-3LAU7EE6   C:\Users\Ayush Aryan\Downloads\_ProjectScratch\Scr5DC5
-     1             LAPTOP-3LAU7EE6   C:\Users\Ayush Aryan\Downloads\_ProjectScratch\Scr5DC5
-     2             LAPTOP-3LAU7EE6   C:\Users\Ayush Aryan\Downloads\_ProjectScratch\Scr5DC5
-     3             LAPTOP-3LAU7EE6   C:\Users\Ayush Aryan\Downloads\_ProjectScratch\Scr5DC5
+     0             WORKSTATION-01   C:\Users\Ayush Aryan\Downloads\_ProjectScratch\Scr5DC5
+     1             WORKSTATION-01   C:\Users\Ayush Aryan\Downloads\_ProjectScratch\Scr5DC5
+     2             WORKSTATION-01   C:\Users\Ayush Aryan\Downloads\_ProjectScratch\Scr5DC5
+     3             WORKSTATION-01   C:\Users\Ayush Aryan\Downloads\_ProjectScratch\Scr5DC5
  
 Latency time from master to core     1 =    4.992 microseconds
 Latency time from master to core     2 =    5.142 microseconds

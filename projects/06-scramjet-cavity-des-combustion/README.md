@@ -141,7 +141,7 @@ to a converged statistical steady state or not retained. Treat this project as
 
 | | |
 |---|---|
-| Host | `LAPTOP-3LAU7EE6` |
+| Host | `WORKSTATION-01` |
 | CPU | AMD Ryzen 7 7445HS w/ Radeon 740M Graphics |
 | Cores used | 1 of 12 |
 | MPI | Intel |

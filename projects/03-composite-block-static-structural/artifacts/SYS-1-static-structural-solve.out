@@ -178,7 +178,7 @@
 
  *** MAPDL - ENGINEERING ANALYSIS SYSTEM  RELEASE 2026 R1          26.1     ***
  Ansys Mechanical Enterprise Academic Student      
- 01055371  VERSION=WINDOWS x64   01:00:03  AUG 05, 2026 Elapsed Time=      5.146
+ XXXXXXXX  VERSION=WINDOWS x64   01:00:03  AUG 05, 2026 Elapsed Time=      5.146
 
  Composite block--Static Structural (B5)                                       
 
@@ -357,7 +357,7 @@
 
  *** MAPDL - ENGINEERING ANALYSIS SYSTEM  RELEASE 2026 R1          26.1     ***
  Ansys Mechanical Enterprise Academic Student      
- 01055371  VERSION=WINDOWS x64   01:00:04  AUG 05, 2026 Elapsed Time=      5.861
+ XXXXXXXX  VERSION=WINDOWS x64   01:00:04  AUG 05, 2026 Elapsed Time=      5.861
 
  Composite block--Static Structural (B5)                                       
 
@@ -684,7 +684,7 @@
 
  *** MAPDL - ENGINEERING ANALYSIS SYSTEM  RELEASE 2026 R1          26.1     ***
  Ansys Mechanical Enterprise Academic Student      
- 01055371  VERSION=WINDOWS x64   01:00:27  AUG 05, 2026 Elapsed Time=     29.115
+ XXXXXXXX  VERSION=WINDOWS x64   01:00:27  AUG 05, 2026 Elapsed Time=     29.115
 
  Composite block--Static Structural (B5)                                       
 
@@ -785,10 +785,10 @@ Input File: dummy.dat
 
   Core                Machine Name   Working Directory
  -----------------------------------------------------
-     0             LAPTOP-3LAU7EE6   C:\Users\Ayush Aryan\Downloads\_ProjectScratch\Scr5ECC
-     1             LAPTOP-3LAU7EE6   C:\Users\Ayush Aryan\Downloads\_ProjectScratch\Scr5ECC
-     2             LAPTOP-3LAU7EE6   C:\Users\Ayush Aryan\Downloads\_ProjectScratch\Scr5ECC
-     3             LAPTOP-3LAU7EE6   C:\Users\Ayush Aryan\Downloads\_ProjectScratch\Scr5ECC
+     0             WORKSTATION-01   C:\Users\Ayush Aryan\Downloads\_ProjectScratch\Scr5ECC
+     1             WORKSTATION-01   C:\Users\Ayush Aryan\Downloads\_ProjectScratch\Scr5ECC
+     2             WORKSTATION-01   C:\Users\Ayush Aryan\Downloads\_ProjectScratch\Scr5ECC
+     3             WORKSTATION-01   C:\Users\Ayush Aryan\Downloads\_ProjectScratch\Scr5ECC
  
 Latency time from master to core     1 =    5.545 microseconds
 Latency time from master to core     2 =    4.870 microseconds

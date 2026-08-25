@@ -5,8 +5,10 @@
 # never rewrites line endings inside them — a mangled .wbpj will not open.
 *.wbpj  -text -diff
 
-# Solver output is machine-generated. Keep it byte-exact so the quoted excerpts
-# in the LOG.md files stay verifiable against the artifact.
+# Solver output is machine-generated. Keep it unmodified by Git so the quoted
+# excerpts in the LOG.md files stay verifiable against the artifact. (Two
+# identifiers were redacted before the first push -- see README.md -> Redactions.
+# Nothing else in these files was altered.)
 *.out   -text
 *.prt   -text
 *.trn   -text

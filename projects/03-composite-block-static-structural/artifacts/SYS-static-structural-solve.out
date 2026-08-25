@@ -178,7 +178,7 @@
 
  *** MAPDL - ENGINEERING ANALYSIS SYSTEM  RELEASE 2026 R1          26.1     ***
  Ansys Mechanical Enterprise Academic Student      
- 01055371  VERSION=WINDOWS x64   01:14:47  AUG 05, 2026 Elapsed Time=      5.106
+ XXXXXXXX  VERSION=WINDOWS x64   01:14:47  AUG 05, 2026 Elapsed Time=      5.106
 
  Composite block--Static Structural (A5)                                       
 
@@ -357,7 +357,7 @@
 
  *** MAPDL - ENGINEERING ANALYSIS SYSTEM  RELEASE 2026 R1          26.1     ***
  Ansys Mechanical Enterprise Academic Student      
- 01055371  VERSION=WINDOWS x64   01:14:47  AUG 05, 2026 Elapsed Time=      5.483
+ XXXXXXXX  VERSION=WINDOWS x64   01:14:47  AUG 05, 2026 Elapsed Time=      5.483
 
  Composite block--Static Structural (A5)                                       
 
@@ -730,7 +730,7 @@
 
  *** MAPDL - ENGINEERING ANALYSIS SYSTEM  RELEASE 2026 R1          26.1     ***
  Ansys Mechanical Enterprise Academic Student      
- 01055371  VERSION=WINDOWS x64   01:15:00  AUG 05, 2026 Elapsed Time=     18.848
+ XXXXXXXX  VERSION=WINDOWS x64   01:15:00  AUG 05, 2026 Elapsed Time=     18.848
 
  Composite block--Static Structural (A5)                                       
 
@@ -823,7 +823,7 @@
 
  *** MAPDL - ENGINEERING ANALYSIS SYSTEM  RELEASE 2026 R1          26.1     ***
  Ansys Mechanical Enterprise Academic Student      
- 01055371  VERSION=WINDOWS x64   01:15:10  AUG 05, 2026 Elapsed Time=     28.347
+ XXXXXXXX  VERSION=WINDOWS x64   01:15:10  AUG 05, 2026 Elapsed Time=     28.347
 
  Composite block--Static Structural (A5)                                       
 
@@ -916,7 +916,7 @@
 
  *** MAPDL - ENGINEERING ANALYSIS SYSTEM  RELEASE 2026 R1          26.1     ***
  Ansys Mechanical Enterprise Academic Student      
- 01055371  VERSION=WINDOWS x64   01:15:12  AUG 05, 2026 Elapsed Time=     30.775
+ XXXXXXXX  VERSION=WINDOWS x64   01:15:12  AUG 05, 2026 Elapsed Time=     30.775
 
  Composite block--Static Structural (A5)                                       
 
@@ -1009,7 +1009,7 @@
 
  *** MAPDL - ENGINEERING ANALYSIS SYSTEM  RELEASE 2026 R1          26.1     ***
  Ansys Mechanical Enterprise Academic Student      
- 01055371  VERSION=WINDOWS x64   01:15:15  AUG 05, 2026 Elapsed Time=     33.092
+ XXXXXXXX  VERSION=WINDOWS x64   01:15:15  AUG 05, 2026 Elapsed Time=     33.092
 
  Composite block--Static Structural (A5)                                       
 
@@ -1102,7 +1102,7 @@
 
  *** MAPDL - ENGINEERING ANALYSIS SYSTEM  RELEASE 2026 R1          26.1     ***
  Ansys Mechanical Enterprise Academic Student      
- 01055371  VERSION=WINDOWS x64   01:15:17  AUG 05, 2026 Elapsed Time=     35.518
+ XXXXXXXX  VERSION=WINDOWS x64   01:15:17  AUG 05, 2026 Elapsed Time=     35.518
 
  Composite block--Static Structural (A5)                                       
 
@@ -1195,7 +1195,7 @@
 
  *** MAPDL - ENGINEERING ANALYSIS SYSTEM  RELEASE 2026 R1          26.1     ***
  Ansys Mechanical Enterprise Academic Student      
- 01055371  VERSION=WINDOWS x64   01:15:19  AUG 05, 2026 Elapsed Time=     37.882
+ XXXXXXXX  VERSION=WINDOWS x64   01:15:19  AUG 05, 2026 Elapsed Time=     37.882
 
  Composite block--Static Structural (A5)                                       
 
@@ -1288,7 +1288,7 @@
 
  *** MAPDL - ENGINEERING ANALYSIS SYSTEM  RELEASE 2026 R1          26.1     ***
  Ansys Mechanical Enterprise Academic Student      
- 01055371  VERSION=WINDOWS x64   01:15:21  AUG 05, 2026 Elapsed Time=     39.753
+ XXXXXXXX  VERSION=WINDOWS x64   01:15:21  AUG 05, 2026 Elapsed Time=     39.753
 
  Composite block--Static Structural (A5)                                       
 
@@ -1381,7 +1381,7 @@
 
  *** MAPDL - ENGINEERING ANALYSIS SYSTEM  RELEASE 2026 R1          26.1     ***
  Ansys Mechanical Enterprise Academic Student      
- 01055371  VERSION=WINDOWS x64   01:15:23  AUG 05, 2026 Elapsed Time=     41.546
+ XXXXXXXX  VERSION=WINDOWS x64   01:15:23  AUG 05, 2026 Elapsed Time=     41.546
 
  Composite block--Static Structural (A5)                                       
 
@@ -1474,7 +1474,7 @@
 
  *** MAPDL - ENGINEERING ANALYSIS SYSTEM  RELEASE 2026 R1          26.1     ***
  Ansys Mechanical Enterprise Academic Student      
- 01055371  VERSION=WINDOWS x64   01:15:25  AUG 05, 2026 Elapsed Time=     43.367
+ XXXXXXXX  VERSION=WINDOWS x64   01:15:25  AUG 05, 2026 Elapsed Time=     43.367
 
  Composite block--Static Structural (A5)                                       
 
@@ -1521,7 +1521,7 @@
 
  *** MAPDL - ENGINEERING ANALYSIS SYSTEM  RELEASE 2026 R1          26.1     ***
  Ansys Mechanical Enterprise Academic Student      
- 01055371  VERSION=WINDOWS x64   01:15:27  AUG 05, 2026 Elapsed Time=     45.661
+ XXXXXXXX  VERSION=WINDOWS x64   01:15:27  AUG 05, 2026 Elapsed Time=     45.661
 
  Composite block--Static Structural (A5)                                       
 
@@ -1622,10 +1622,10 @@ Input File: dummy.dat
 
   Core                Machine Name   Working Directory
  -----------------------------------------------------
-     0             LAPTOP-3LAU7EE6   C:\Users\Ayush Aryan\Downloads\_ProjectScratch\Scr2F7D
-     1             LAPTOP-3LAU7EE6   C:\Users\Ayush Aryan\Downloads\_ProjectScratch\Scr2F7D
-     2             LAPTOP-3LAU7EE6   C:\Users\Ayush Aryan\Downloads\_ProjectScratch\Scr2F7D
-     3             LAPTOP-3LAU7EE6   C:\Users\Ayush Aryan\Downloads\_ProjectScratch\Scr2F7D
+     0             WORKSTATION-01   C:\Users\Ayush Aryan\Downloads\_ProjectScratch\Scr2F7D
+     1             WORKSTATION-01   C:\Users\Ayush Aryan\Downloads\_ProjectScratch\Scr2F7D
+     2             WORKSTATION-01   C:\Users\Ayush Aryan\Downloads\_ProjectScratch\Scr2F7D
+     3             WORKSTATION-01   C:\Users\Ayush Aryan\Downloads\_ProjectScratch\Scr2F7D
  
 Latency time from master to core     1 =    5.927 microseconds
 Latency time from master to core     2 =    5.432 microseconds

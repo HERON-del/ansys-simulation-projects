@@ -17,8 +17,8 @@ Executable Path: C:/PROGRA~1/ANSYSI~1/ANSYSS~1/v261/fluent/ntbin/win64/fluent.ex
 ---------------------------------------------------------------------------
 ID    Hostname         Core  O.S.         PID    CPU Model Name
 ---------------------------------------------------------------------------
-n0*   LAPTOP-3LAU7EE6  1/12  Windows-x64  20932  AMD Ryzen 7 7445HS w/ Radeon 740M
-host  LAPTOP-3LAU7EE6       Windows-x64  33932  AMD Ryzen 7 7445HS w/ Radeon 740M
+n0*   WORKSTATION-01  1/12  Windows-x64  20932  AMD Ryzen 7 7445HS w/ Radeon 740M
+host  WORKSTATION-01       Windows-x64  33932  AMD Ryzen 7 7445HS w/ Radeon 740M
 
 MPI Option Selected: intel
 Selected system interconnect: default

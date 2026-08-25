@@ -167,7 +167,7 @@
 
  *** MAPDL - ENGINEERING ANALYSIS SYSTEM  RELEASE 2026 R1          26.1     ***
  Ansys Mechanical Enterprise Academic Student      
- 01055371  VERSION=WINDOWS x64   22:16:21  AUG 10, 2026 Elapsed Time=      5.507
+ XXXXXXXX  VERSION=WINDOWS x64   22:16:21  AUG 10, 2026 Elapsed Time=      5.507
 
  wbnew--Modal (A5)                                                             
 
@@ -318,7 +318,7 @@
 
  *** MAPDL - ENGINEERING ANALYSIS SYSTEM  RELEASE 2026 R1          26.1     ***
  Ansys Mechanical Enterprise Academic Student      
- 01055371  VERSION=WINDOWS x64   22:16:23  AUG 10, 2026 Elapsed Time=      6.778
+ XXXXXXXX  VERSION=WINDOWS x64   22:16:23  AUG 10, 2026 Elapsed Time=      6.778
 
  wbnew--Modal (A5)                                                             
 
@@ -1097,7 +1097,7 @@
 
  *** MAPDL - ENGINEERING ANALYSIS SYSTEM  RELEASE 2026 R1          26.1     ***
  Ansys Mechanical Enterprise Academic Student      
- 01055371  VERSION=WINDOWS x64   22:16:53  AUG 10, 2026 Elapsed Time=     36.993
+ XXXXXXXX  VERSION=WINDOWS x64   22:16:53  AUG 10, 2026 Elapsed Time=     36.993
 
  wbnew--Modal (A5)                                                             
 
@@ -1119,7 +1119,7 @@
 
  *** MAPDL - ENGINEERING ANALYSIS SYSTEM  RELEASE 2026 R1          26.1     ***
  Ansys Mechanical Enterprise Academic Student      
- 01055371  VERSION=WINDOWS x64   22:16:53  AUG 10, 2026 Elapsed Time=     37.442
+ XXXXXXXX  VERSION=WINDOWS x64   22:16:53  AUG 10, 2026 Elapsed Time=     37.442
 
  wbnew--Modal (A5)                                                             
 
@@ -1278,7 +1278,7 @@
 
  *** MAPDL - ENGINEERING ANALYSIS SYSTEM  RELEASE 2026 R1          26.1     ***
  Ansys Mechanical Enterprise Academic Student      
- 01055371  VERSION=WINDOWS x64   22:16:54  AUG 10, 2026 Elapsed Time=     38.140
+ XXXXXXXX  VERSION=WINDOWS x64   22:16:54  AUG 10, 2026 Elapsed Time=     38.140
 
  wbnew--Modal (A5)                                                             
 
@@ -1374,10 +1374,10 @@ Input File: dummy.dat
 
   Core                Machine Name   Working Directory
  -----------------------------------------------------
-     0             LAPTOP-3LAU7EE6   C:\Users\Ayush Aryan\AppData\Local\Temp\WB_Ayush Aryan_33176_2\_ProjectScratch\ScrB749
-     1             LAPTOP-3LAU7EE6   C:\Users\Ayush Aryan\AppData\Local\Temp\WB_Ayush Aryan_33176_2\_ProjectScratch\ScrB749
-     2             LAPTOP-3LAU7EE6   C:\Users\Ayush Aryan\AppData\Local\Temp\WB_Ayush Aryan_33176_2\_ProjectScratch\ScrB749
-     3             LAPTOP-3LAU7EE6   C:\Users\Ayush Aryan\AppData\Local\Temp\WB_Ayush Aryan_33176_2\_ProjectScratch\ScrB749
+     0             WORKSTATION-01   C:\Users\Ayush Aryan\AppData\Local\Temp\WB_Ayush Aryan_33176_2\_ProjectScratch\ScrB749
+     1             WORKSTATION-01   C:\Users\Ayush Aryan\AppData\Local\Temp\WB_Ayush Aryan_33176_2\_ProjectScratch\ScrB749
+     2             WORKSTATION-01   C:\Users\Ayush Aryan\AppData\Local\Temp\WB_Ayush Aryan_33176_2\_ProjectScratch\ScrB749
+     3             WORKSTATION-01   C:\Users\Ayush Aryan\AppData\Local\Temp\WB_Ayush Aryan_33176_2\_ProjectScratch\ScrB749
  
 Latency time from master to core     1 =    4.593 microseconds
 Latency time from master to core     2 =    5.036 microseconds
