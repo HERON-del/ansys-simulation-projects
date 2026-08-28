@@ -16,7 +16,7 @@ and the small text artifacts those documents are drawn from.
 | 03 | [Composite Block — Static Structural](projects/03-composite-block-static-structural) | Mechanical APDL | Static structural ×2 | Solved |
 | 04 | [Payload Structure — Modal](projects/04-payload-structure-modal) | Mechanical APDL | Modal (Block Lanczos) | Solved |
 | 05 | [Shuttle Crash — Explicit Dynamics](projects/05-shuttle-crash-explicit-dynamics) | Autodyn | Explicit transient impact ×2 | Solved |
-| 06 | [Cavity Scramjet Combustor — DES](projects/06-scramjet-cavity-des-combustion) | Fluent | Transient DES + combustion | Setup only |
+| 06 | [Cavity Scramjet Combustor — DES](projects/06-scramjet-cavity-des-combustion) | Fluent | Transient DES + combustion | Solved |
 
 ## At a glance
 
